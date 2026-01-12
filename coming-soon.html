@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Tessen Liminal Rush</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/icons/icon_48x48.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        .coming-soon-hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at 50% 50%, #0a156b 0%, var(--bg-color) 70%);
+            padding: 2rem;
+        }
+
+        .coming-soon-hero h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            color: var(--accent-primary);
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            font-style: italic;
+        }
+
+        .coming-soon-hero p {
+            font-size: 1.5rem;
+            max-width: 600px;
+            color: #ccc;
+            margin-bottom: 3rem;
+            line-height: 1.6;
+        }
+
+        .progress-bar {
+            width: 300px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 60%;
+            background: var(--accent-primary);
+            animation: load 2s infinite ease-in-out;
+        }
+
+        @keyframes load {
+            0% {
+                left: -100%;
+            }
+
+            100% {
+                left: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/logo/logo_297x111.png" alt="Tessen Liminal Rush">
+                </a>
+            </div>
+            <a href="index.html" class="btn-primary-small">BACK TO HOME</a>
+        </div>
+    </header>
+
+    <section class="coming-soon-hero">
+        <h1>In Development</h1>
+        <p>Tessen Liminal Rush is currently being forged in the digital foundries. Join our community to stay updated on
+            the release date.</p>
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+        <a href="index.html" class="btn-secondary-large">RETURN TO BASE</a>
+    </section>
+</body>
+
+</html>

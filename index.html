@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tessen Liminal Rush - The Ultimate Future Sports Experience.">
+    <meta name="google" content="notranslate">
+    <title>Tessen Liminal Rush</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/icons/icon_48x48.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="assets/logo/logo_297x111.png" alt="Tessen Liminal Rush">
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#game" class="active" data-i18n="nav_game">Game</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#levels" data-i18n="nav_levels">Levels</a></li>
+                    <li><a href="#personalization" data-i18n="nav_customization">Customization</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="custom-lang-dropdown">
+                    <button id="lang-toggle" aria-label="Select Language">🇺🇸</button>
+                    <ul id="lang-menu" class="hidden">
+                        <li><button class="lang-option" data-lang="en">🇺🇸 EN</button></li>
+                        <li><button class="lang-option" data-lang="pt">🇧🇷 PT</button></li>
+                        <li><button class="lang-option" data-lang="es">🇪🇸 ES</button></li>
+                        <li><button class="lang-option" data-lang="it">🇮🇹 IT</button></li>
+                        <li><button class="lang-option" data-lang="fr">🇫🇷 FR</button></li>
+                    </ul>
+                </div>
+                <a href="coming-soon.html" class="btn-primary-small" data-i18n="nav_play">Play Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section" id="game">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-slider">
+                <!-- Javascript will populate this -->
+                <div class="loading-text" data-i18n="hero_loading">Loading Visuals...</div>
+            </div>
+            <div class="cta-group">
+                <a href="https://www.youtube.com/watch?v=_m-bZh8dZAk&t=10s" target="_blank" class="btn-secondary-large"
+                    id="watch-trailer" data-i18n="hero_trailer">WATCH TRAILER</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fullscreen Image Modal -->
+    <div id="fullscreen-modal" class="hidden">
+        <button id="close-modal" aria-label="Close">&times;</button>
+        <button id="prev-modal" aria-label="Previous">&#10094;</button>
+        <img id="fullscreen-image" src="" alt="Fullscreen View">
+        <button id="next-modal" aria-label="Next">&#10095;</button>
+    </div>
+
+
+
+    <!-- Scripts -->
+    <script src="assets/lang/lang.js"></script>
+    <script src="i18n.js"></script>
+    <script src="slider.js"></script>
+
+
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about_title">SOBRE O JOGO</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="about-content">
+                <p class="about-text" data-i18n="about_intro_1">
+                    <span class="text-accent">Tessen: Liminal Rush</span> é um jogo mobile de corrida onde você controla
+                    uma <span class="text-white">moeda em alta velocidade</span>, girando constantemente enquanto avança
+                    por uma pista dinâmica e desafiadora. O objetivo é completar <span class="text-accent">4
+                        voltas</span> para vencer a corrida, mantendo precisão, ritmo e atenção a cada movimento.
+                </p>
+
+                <p class="about-text" data-i18n="about_intro_2">
+                    Durante a corrida, a moeda pode ser controlada em <span class="text-white">5 faixas
+                        diferentes</span>, exigindo reflexos rápidos para desviar de perigos e posicionar-se
+                    corretamente. Ao longo do percurso, você deve coletar <span class="item-star">estrelas</span>, <span
+                        class="item-ball">bolas</span> e <span class="item-coin">moedas</span>. Tudo o que for coletado
+                    é armazenado no seu inventário, tornando cada decisão importante para o progresso da partida.
+                </p>
+
+                <div class="risk-block">
+                    <p class="about-text" data-i18n="about_risk_intro">
+                        No entanto, o <span class="text-risk">risco é constante</span>. Caso você colida com um inimigo,
+                        ocorre um erro, e o sistema de penalidades entra em ação. Você possui até <span
+                            class="text-accent">4 chances</span> de errar, desde que tenha itens coletados:
+                    </p>
+
+                    <ul class="penalty-log">
+                        <li data-i18n="penalty_1"><span class="log-marker">>></span> Primeiro erro: <span
+                                class="log-detail">todas as MOEDAS
+                                são perdidas.</span></li>
+                        <li data-i18n="penalty_2"><span class="log-marker">>></span> Segundo erro consecutivo: <span
+                                class="log-detail">você
+                                perde as BOLAS.</span></li>
+                        <li data-i18n="penalty_3"><span class="log-marker">>></span> Terceiro erro consecutivo: <span
+                                class="log-detail">as
+                                ESTRELAS são perdidas.</span></li>
+                        <li class="fatal-error" data-i18n="penalty_4"><span class="log-marker">>></span> Quarto erro:
+                            <span class="log-detail">resulta em GAME OVER.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <p class="about-text closing-text" data-i18n="about_closing">
+                    <span class="text-accent">Tessen: Liminal Rush</span> combina velocidade, estratégia e gerenciamento
+                    de risco, onde cada coleta e cada desvio podem ser a diferença entre a vitória e o fim da corrida.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Levels Section --- -->
+    <!-- --- Levels Section --- -->
+    <section class="levels-section" id="levels">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="levels_title">NÍVEIS</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="levels-content">
+                <!-- Intro & Concepts -->
+                <div class="level-intro-grid">
+                    <div class="level-text-block about-card">
+                        <p class="about-text" data-i18n="levels_intro">
+                            <span class="text-accent">Em Tessen: Liminal Rush</span>, o progresso do jogador é
+                            construído em torno de <span class="text-white">recompensas, risco e escolhas
+                                estratégicas</span>, tornando cada corrida uma decisão importante.
+                        </p>
+
+                        <div class="rewards-box">
+                            <h3 data-i18n="rewards_title"><span class="card-icon mini">🎁</span> RECOMPENSAS</h3>
+                            <p data-i18n="rewards_desc">Durante as corridas, você coleta <span
+                                    class="item-coin">Moedas</span>, <span class="item-ball">Bolas</span> e <span
+                                    class="item-star">Estrelas</span>. Esses
+                                itens funcionam tanto como recursos de entrada quanto como recompensas finais. <br><em
+                                    class="text-accent">Jogadas limpas e consistentes garantem o lucro!</em></p>
+                        </div>
+                    </div>
+
+                    <div class="level-image-block">
+                        <div class="image-wrapper">
+                            <img src="assets/cover/Tessen_Image_Select_Level.jpg" alt="Seleção de Níveis Tessen">
+                            <div class="img-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Levels System -->
+                <div class="worlds-container">
+                    <h3 class="subsection-title" data-i18n="levels_system_title">SISTEMA DE NÍVEIS</h3>
+                    <p class="section-desc" data-i18n="levels_system_desc">Inspirados em espaços liminares e oníricos,
+                        cada cenário possui identidade e
+                        desafios próprios:</p>
+
+                    <div class="worlds-grid">
+                        <div class="world-card dream-field">
+                            <div class="world-header">
+                                <span class="world-icon">🟢</span>
+                                <h4 data-i18n="level_df_title">DREAM FIELD</h4>
+                            </div>
+                            <p class="world-desc" data-i18n="level_df_desc">Recomendado para iniciantes. Ideal para
+                                aprender mecânicas, controle
+                                das 5 faixas e ritmo.</p>
+                        </div>
+
+                        <div class="world-card dream-sky">
+                            <div class="world-header">
+                                <span class="world-icon">🔵</span>
+                                <h4 data-i18n="level_ds_title">DREAM SKY</h4>
+                            </div>
+                            <p class="world-desc" data-i18n="level_ds_desc">Ambientes abertos e instáveis. Exige maior
+                                precisão e leitura rápida
+                                de pista.</p>
+                        </div>
+
+                        <div class="world-card dream-pool">
+                            <div class="world-header">
+                                <span class="world-icon">🟣</span>
+                                <h4 data-i18n="level_dp_title">DREAM POOL</h4>
+                            </div>
+                            <p class="world-desc" data-i18n="level_dp_desc">Traiçoeiro e opressivo. Pressão constante e
+                                padrões difíceis de
+                                prever.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Difficulty & Risk -->
+                <div class="difficulty-risk-container">
+                    <div class="risk-info about-card">
+                        <h3 data-i18n="cost_risk_title"><span class="card-icon mini">💸</span> CUSTO & RISCO</h3>
+                        <p data-i18n="cost_risk_desc_1">Cada nível possui um <strong>Custo de Entrada</strong> (moedas).
+                            Existe sempre o risco de não
+                            recuperar o investimento se houver falhas ou desistência.</p>
+                        <p class="warning-text" data-i18n="cost_risk_desc_2">"Cada corrida é uma aposta consciente entre
+                            controle, coragem e
+                            recompensa."</p>
+                    </div>
+
+                    <div class="difficulty-scale about-card">
+                        <h3 data-i18n="difficulty_title"><span class="card-icon mini">📈</span> DIFICULDADE</h3>
+                        <p class="about-text" data-i18n="difficulty_desc_1">
+                            Antes de iniciar a corrida, você define o nível do desafio: <span
+                                class="diff-text easy">Easy</span>, <span class="diff-text medium">Medium</span>, <span
+                                class="diff-text hard">Hard</span> ou <span class="diff-text vhard">Very Hard</span>.
+                        </p>
+                        <p class="about-text" data-i18n="difficulty_desc_2">
+                            Quanto maior a dificuldade, mais implacável é o ambiente, porém <span
+                                class="text-accent">drasticamente maiores</span> são as recompensas obtidas.
+                        </p>
+                        <p class="about-text" data-i18n="difficulty_desc_3">
+                            Jogadores experientes são incentivados a assumir riscos mortais em troca de fortunas,
+                            enquanto iniciantes podem optar por segurança.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Personalization Section --- -->
+    <!-- --- Personalization Section --- -->
+    <section class="personalization-section" id="personalization">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="pers_title">CUSTOMIZATION</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="pers-content-grid">
+                <!-- Text Content (Full) -->
+                <div class="pers-text about-card">
+                    <p class="about-text" data-i18n="pers_intro_1">
+                        <span class="text-accent">In Tessen: Liminal Rush</span>, customization is an essential part of
+                        the experience, allowing each player to build their identity within the game.
+                    </p>
+                    <p class="about-text" data-i18n="pers_intro_2">
+                        There are several unlockable coins, each themed after football players, reflecting styles,
+                        attitudes, and striking presences on the field. These coins are not just visual: they represent
+                        <span class=\"text-white\">progress, status, and value</span> within the game.
+                    </p>
+                    <p class="about-text" data-i18n="pers_intro_3">
+                        Each coin has <span class="text-accent">10 evolution levels</span>. Whenever the player
+                        completes four laps in any level, the used coin gains <strong>Experience (EXP)</strong>. As EXP
+                        increases, a <span class="text-accent">crown of stars</span> begins to emerge above the coin,
+                        becoming increasingly visible and imposing. The higher the level, the more glorious the coin
+                        becomes, clearly conveying how far that player has advanced.
+                    </p>
+                    <div class="highlight-box">
+                        <p class="about-text" data-i18n="pers_highlight">
+                            Additionally, the game allows customizing the player uniform associated with the coin. The
+                            uniform can have its colors freely edited from <strong>three base colors</strong>, enabling
+                            unique combinations and fully personalized styles.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Visual Block (Side Effect) -->
+                <div class="pers-visual">
+                    <div class="color-slider-clean">
+                        <img src="assets/cover/Tessen_Image_Selected_Color_1.jpg" class="c-slide active"
+                            alt="Customization Color 1">
+                        <img src="assets/cover/Tessen_Image_Selected_Color_2.jpg" class="c-slide"
+                            alt="Customization Color 2">
+                        <img src="assets/cover/Tessen_Image_Selected_Color_3.jpg" class="c-slide"
+                            alt="Customization Color 3">
+                        <div class="scan-line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pers-footer about-text closing-text" data-i18n="pers_closing_1">
+                <p>Evolution is not just aesthetic. The higher the EXP level, the more valuable the coin becomes. In
+                    times of difficulty, when the player runs out of resources to pay for level entry, it is possible to
+                    sell evolved coins, transforming prestige into a new chance to keep playing.
+                </p>
+                <br>
+                "In Tessen: Liminal Rush, customization, progress, and economy connect, making each coin tell a story —
+                and potentially decide your future in the game."
+            </div>
+
+            <div class="pers-footer about-text closing-text" data-i18n="pers_quote">
+                "In Tessen: Liminal Rush, customization, progress, and economy connect, making each coin tell a story —
+                and potentially decide your future in the game."
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="assets/logo/logo_297x111.png" alt="Tessen Liminal Rush">
+            </div>
+            <p data-i18n="footer_rights">&copy; 2026 Tessen Liminal Rush. All rights reserved.</p>
+            <div class="socials">
+                <a href="https://www.youtube.com/@TessenLiminalRush" target="_blank"
+                    data-i18n="footer_youtube">YouTube</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

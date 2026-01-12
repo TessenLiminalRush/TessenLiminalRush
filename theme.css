@@ -1,0 +1,19 @@
+:root {
+    /* User Defined Color Profile */
+    --color-blue: #00074d;
+    --color-yellow: #ffcb00;
+    --color-gray: #3e3e3f;
+    --color-white: #ffffff;
+
+    /* Semantic Mappings */
+    --bg-color: var(--color-blue);
+    --text-color: var(--color-white);
+    --accent-primary: var(--color-yellow);
+    --accent-secondary: var(--color-gray);
+
+    /* Glass Effect Adjustments based on new palette */
+    --glass-bg: rgba(62, 62, 63, 0.2);
+    /* using gray with transparency */
+    --glass-border: rgba(255, 203, 0, 0.3);
+    /* using yellow with transparency */
+}
